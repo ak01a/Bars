@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'"><title>Bars Island</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../shared/select.css"></head>
+<body><main>
+<header><button id="toggle"><img id="tiny" src="../../assets/icon.png"><strong id="summary">Bars</strong><span id="privacy"></span><span id="time"></span></button><button id="settings" title="Island settings">⚙</button></header>
+<section id="panel" hidden>
+<nav><button data-page="home">Overview</button><button data-page="music">Music</button><button data-page="tools">Timer & notes</button><button data-page="files">File shelf</button><button data-page="apps">Apps</button><button data-page="water">Water</button><button data-page="tasks">To-do</button><button data-page="calendar">Calendar</button><button data-page="forecastPage">Weather</button><button data-page="hardware">Hardware</button><button data-page="verses">Lyrics</button><button data-page="lookup">Lookup</button></nav>
+<div id="calendar" class="extra" hidden><div id="month"></div><div id="days"></div></div>
+<div id="forecastPage" class="extra" hidden><h2 id="city"></h2><div id="week"></div></div>
+<div id="hardware" class="extra" hidden><h2>Hardware monitor</h2><div id="meters"></div></div>
+<div id="verses" class="extra" hidden></div>
+<div id="lookup" class="extra" hidden><form id="search"><input type="search" id="query" placeholder="Search Wikipedia" required maxlength="150"><button>Look up</button></form><div id="recent"></div><p id="answer"></p></div>
+<div id="grid">
+<article id="player"><img id="cover" src="../../assets/icon.png"><div><b id="title">Nothing playing</b><small id="artist">Windows media</small><div id="transport"><button data-command="previous">◀◀</button><button data-command="play-pause" id="play">▶</button><button data-command="next">▶▶</button></div></div><input type="range" aria-label="Seek playback" id="progress" min="0" max="1" step="any" value="0" disabled></article>
+<article id="weather"><b id="bigTime"></b><small id="date"></small><button id="forecast">Set weather location</button></article>
+<article id="quick"><button data-link="wifi">Wi-Fi</button><button data-link="bluetooth">Bluetooth</button><button data-link="power" id="battery">Power</button><button data-link="focus">Focus</button></article>
+<article id="levels"></article><article id="stats"><div>CPU<b id="cpu">—</b></div><div>RAM<b id="ram">—</b></div><div>↓ Network<b id="net">—</b></div></article>
+</div>
+<div id="music" hidden><p id="line"></p></div>
+<div id="tools" hidden><article><b id="count">Focus timer</b><div><input id="minutes" type="number" min="1" max="1440" value="25"> min <button id="start">Start</button><button id="cancel">Reset</button></div></article><textarea id="note" placeholder="Quick note · saved on this PC" maxlength="6000"></textarea></div>
+<div id="files" hidden><p>Drop files here. Click to open or drag back out. <button id="clearShelf">Clear shortcuts</button></p><div id="shelf"></div></div>
+<div id="apps" hidden><button id="pin">＋ Pin an app</button><div id="pins"></div></div>
+<div id="water" hidden><h3>Water reminder</h3><div id="waterTotal"></div><progress id="waterBar" max="2000" value="0"></progress>
+<div class="waterActions"><button id="drink">+ 250 ml</button><button id="undoDrink">Undo</button><label>Goal <input type="number" id="goal" min="250" max="10000" step="250" value="2000"> ml</label>
+<select id="reminder"><option value="0">Reminders off</option><option value="30">30 min</option><option value="60">Hourly</option><option value="120">Every 2 hours</option></select></div><div id="history"></div></div>
+<div id="tasks" hidden><form id="taskForm"><input id="taskInput" placeholder="New task" maxlength="200" required><button>Add</button></form><div id="taskList"></div></div>
+<footer><div id="dock"></div><button data-link="notifications">Notifications</button><button data-link="sound">Sound</button><button data-link="display">Display</button></footer>
+</section></main><link rel="stylesheet" href="recording.css"><script src="island.js"></script><script src="recording.js"></script></body></html>
+

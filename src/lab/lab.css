@@ -1,0 +1,14 @@
+/* The lab widgets: the lyrics container (../lyrics/lyrics.css) plus two canvases. */
+
+#canvas,
+#scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#canvas {
+  opacity: 0;
+}

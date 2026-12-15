@@ -1,0 +1,89 @@
+body{font-family:"Segoe UI Variable Text","Segoe UI",sans-serif;--tile:#ffffff0e}
+body main{position:relative;border-radius:24px;background-color:rgba(var(--base),var(--alpha));background-image:linear-gradient(180deg,#ffffff09,#0001);box-shadow:inset 0 1px 2px #ffffff0a}
+body.opened main{border-radius:45px;background-image:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent) 10%,transparent),transparent 82%),linear-gradient(#ffffff04,#0001)}
+body.opened header,footer,#music,body.opened #settings,#month,#city,#week,#meters,#verses,#hardware h2{display:none!important}
+header,#toggle{height:42px;padding:0;background:none!important;color:inherit!important}
+#toggle{gap:15px;font-weight:600;font-size:1.23em;justify-content:center}
+#time{order:1;flex:none}#sky{order:2;border-left:1px solid #8886;display:flex;align-items:center;padding-left:14px;gap:8px}
+#sky svg,#weatherCard svg{color:#56cde0}#privacy{order:3;display:flex;gap:4px}
+#privacy:empty{display:none}
+#privacy i{display:block;width:9px;height:9px;background:#ff9e10;border-radius:50%;animation:pulse 2s ease-in-out infinite alternate}
+#privacy .camera{background:#3cdb5e}@keyframes pulse{to{opacity:.65}}
+#summary{flex:0 1 auto;font-size:.88em;max-width:62%;white-space:nowrap}
+#panel{padding:0;width:100%;height:100%}
+nav{position:absolute;z-index:8;right:2px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:0;margin:0;mask-image:none;overflow:visible}
+nav button{display:grid;place-items:center;padding:0;width:17px;height:9px;font-size:0;background:none!important}
+nav button:after{content:'';display:block;width:5px;height:5px;border-radius:100%;background:currentColor;opacity:.23}
+nav button:is(.active,:hover):after{opacity:1}nav button.active{color:inherit}
+body[data-view=music] #grid.music,body[data-view=music] #grid.music #player{display:block;position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;background:none}
+body[data-view=music] #grid.music #cover{position:absolute;left:25px;top:21px;width:67px;height:67px;border-radius:17px;object-fit:cover}
+#player #title,#player #artist{position:absolute;left:111px;right:72px;top:35px;font-size:1.12em;line-height:20px;margin:0}
+#player #artist{top:56px;font-size:.87em;opacity:.55}
+#player #badge{position:absolute;top:65px;left:68px;width:20px;height:20px;background:#101016;color:var(--accent);border-radius:50%;padding:3px}
+#wave{position:absolute;right:25px;top:42px;height:25px;display:flex;align-items:center;gap:2.6px}
+#wave i{background:var(--accent);width:2.5px;height:4px;border-radius:4px;transition:height .075s linear;opacity:.8}
+#elapsed,#left{font-size:.85em;color:inherit;opacity:.58;position:absolute;top:112px;font-variant-numeric:tabular-nums}
+#elapsed{right:332px}#left{left:334px}
+#player #progress{position:absolute;top:111px;left:76px;width:248px;height:17px;appearance:none;background:none;outline-offset:2px}
+#progress::-webkit-slider-runnable-track{height:5px;border-radius:8px;background:linear-gradient(to right,var(--accent) var(--played),#8885 var(--played))}
+#progress::-webkit-slider-thumb{appearance:none;width:11px;height:11px;border-radius:50%;background:white;border:1.5px solid var(--accent);margin-top:-3px}
+#player #transport{position:absolute;left:50%;transform:translateX(-50%);top:133px;gap:28px}
+#player #transport button{border-radius:50%;color:var(--accent);background:var(--tile);width:34px;height:34px;padding:6px}
+#player #transport #play{width:46px;height:46px;background:#8883}
+#transport #play svg{width:23px;height:23px}
+#transport button:hover,#badge:hover{filter:brightness(1.4);transform:scale(1.07)}
+#sources{position:absolute;left:22px;bottom:24px;display:flex;max-width:88px;overflow:auto;scrollbar-width:none}
+#sources button{width:23px;height:23px;padding:0;flex:none;border-radius:50%;background:var(--tile)}
+#sources .active{box-shadow:inset 0 0 0 1px var(--accent)}
+#panel .extra,#lyricView{padding:18px 27px 18px 23px;height:194px;background:none;overflow:hidden}
+#calendar{display:grid;grid-template-columns:98px 1fr;gap:20px}
+#dayCard{border-radius:14px;text-align:center;background:#8883;padding:6px;font-weight:600;font-size:12px}
+#dayCard b{color:var(--accent)}#dayCard strong{font-size:62px;line-height:82px;letter-spacing:-3px}
+#dayCard span{display:block;opacity:.6;margin-top:15px}
+#days{width:100%;margin:0;align-content:space-between;font-weight:650;place-items:center}
+#days span{padding:0;width:24px;line-height:22px;border-radius:50%}
+#days span:nth-child(7n+1),#days span:nth-child(7n),#days span:nth-child(-n+7){opacity:.42}
+#days span.today{color:#101316;background:var(--accent);opacity:1}
+#weatherCard{width:100%;height:100%;justify-content:space-between;text-align:left}
+#weatherCard strong{display:flex;font-size:38px;align-items:center;gap:6px;margin:4px 0 12px}
+#weatherCard svg{width:34px;height:34px}
+#weatherCard div div,#hardwareCards>div{background:var(--tile);padding:8px 12px;border-radius:10px;margin:4px 0}
+#hardwareCards{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#hardwareCards>div{margin:0;padding:6px 11px;height:48px}
+#hardwareCards small{margin:0;color:var(--accent)}
+#lyricView{display:flex;flex-direction:column;gap:10px;text-align:center;justify-content:center}
+#lyricView b{font-size:1.55em;white-space:normal;line-height:1.16}
+#lyricView small{opacity:.46}
+#panel :is(#files,#apps,#tools,#tasks,#water,#lookup){height:158px;overflow:auto;position:absolute;inset:18px 28px 18px 22px;background:none;padding:4px;scrollbar-width:thin}
+#recent{flex-wrap:wrap}#recent button{max-width:100%;display:block;text-overflow:ellipsis;overflow:hidden}
+#panel #tools article{font-size:13px;padding:5px}#tools textarea{height:89px}
+#panel .waterActions{flex-wrap:wrap}
+body[data-view=home] #grid{display:flex;flex-direction:column;gap:5px;padding:18px 28px 0 22px}
+body[data-view=home] #grid :is(#player,#weather,#stats){display:none}
+#levels{padding:8px 14px}#quick{display:flex;justify-content:space-around}#quick button{flex:1}
+
+body[data-material=acrylic] main{backdrop-filter:blur(20px);background-color:rgba(var(--base),calc(var(--alpha)*.80))}
+body[data-material=mica] main{background-image:linear-gradient(140deg,color-mix(in srgb,var(--accent) 20%,transparent),transparent 80%)}
+html,body{background:transparent!important}
+body main,body.opened main{border:0!important;outline:0;box-shadow:none!important}
+body.depth main{box-shadow:inset 0 -18px 40px #0002!important}
+#toggle:focus:not(:focus-visible){outline:none}
+
+header{padding:0 15px}
+#toggle{width:100%;min-width:0;gap:10px;font-size:1.06em}
+#tiny{flex:none;width:23px;height:23px;border-radius:7px}
+#summary{min-width:0;max-width:none;font-size:.96em}
+#time{flex:none;white-space:nowrap}
+.no-clock #sky{border:none;padding:0}
+#panel #water{inset:13px 28px 12px 25px;height:auto;padding:0;overflow:hidden}
+#water h3{font-size:13px;margin:0 0 3px}
+#waterTotal{font-size:19px;line-height:25px}
+#waterBar{display:block;margin:6px 0;height:5px}
+#water .waterActions{display:grid;grid-template-columns:auto auto 1fr;gap:5px;margin:0;font-size:12px}
+#water .waterActions label{justify-self:end;white-space:nowrap}
+#water #goal{width:62px;padding:4px}
+#water #reminder{grid-column:1/-1;justify-self:start;padding:4px 9px;min-height:26px}
+#water #history{height:16px;margin:5px 0 0;gap:3px}
+
+body.opened main.morph header{display:flex!important;position:absolute;top:0;left:var(--compact-left);width:var(--compact-width);pointer-events:none;z-index:10}
+body.opened main.morph{border-radius:0}

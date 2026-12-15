@@ -1,0 +1,23 @@
+Internal testing only. Public redistribution has not been cleared.
+Bars includes code and resources derived from Weyv. Original authors retain their rights.
+Terms: https://www.weyv.app/legal.html
+Electron notices: LICENSE and LICENSES.chromium.html
+Dependency notices remain in resources/app/node_modules.
+argparse 2.0.1 - Python-2.0 - resources\app\node_modules\argparse
+debug 4.4.3 - MIT - resources\app\node_modules\debug
+electron-updater 6.8.9 - MIT - resources\app\node_modules\electron-updater
+graceful-fs 4.2.11 - ISC - resources\app\node_modules\graceful-fs
+js-yaml 4.3.2 - MIT - resources\app\node_modules\js-yaml
+koffi 2.16.3 - MIT - resources\app\node_modules\koffi
+lazy-val 1.0.5 - MIT - resources\app\node_modules\lazy-val
+lodash.escaperegexp 4.1.2 - MIT - resources\app\node_modules\lodash.escaperegexp
+lodash.isequal 4.5.0 - MIT - resources\app\node_modules\lodash.isequal
+ms 2.1.3 - MIT - resources\app\node_modules\ms
+sax 1.6.1 - BlueOak-1.0.0 - resources\app\node_modules\sax
+tiny-typed-emitter 2.1.0 - MIT - resources\app\node_modules\tiny-typed-emitter
+builder-util-runtime 9.7.0 - MIT - resources\app\node_modules\electron-updater\node_modules\builder-util-runtime
+fs-extra 10.1.0 - MIT - resources\app\node_modules\electron-updater\node_modules\fs-extra
+jsonfile 6.2.1 - MIT - resources\app\node_modules\electron-updater\node_modules\jsonfile
+semver 7.7.4 - ISC - resources\app\node_modules\electron-updater\node_modules\semver
+universalify 2.0.1 - MIT - resources\app\node_modules\electron-updater\node_modules\universalify
+cnoke 4.0.3 - MIT - resources\app\node_modules\koffi\src\cnoke

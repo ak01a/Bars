@@ -1,0 +1,13 @@
+{
+  "name": "bars-desktop",
+  "version": "1.7.0-beta.1",
+  "description": "A desktop widget for Windows: a live music visualizer that sits on your wallpaper.",
+  "main": "src/main/main.js",
+  "author": "Bars contributors",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "koffi": "^2.9.0"
+  },
+  "productName": "Bars",
+  "private": true
+}

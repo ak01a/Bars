@@ -1,0 +1,11 @@
+select,select::picker(select){appearance:base-select}
+select{cursor:pointer;align-items:center;gap:14px}
+select:open{background:var(--tint,#9366ff25)!important;outline:1px solid var(--accent)}
+select::picker-icon{color:var(--accent);font-size:10px;transition:rotate .16s}
+select:open::picker-icon{rotate:180deg}
+select::picker(select){background:var(--surface,#181820);color:var(--text,#fff);border:1px solid #8883;border-radius:14px;box-shadow:0 12px 32px #0005;padding:6px;margin-block:5px;min-width:max(185px,anchor-size(width));max-height:320px;scrollbar-width:thin}
+select option{font:14px "Segoe UI",sans-serif;padding:9px 13px;border-radius:9px;gap:11px;cursor:pointer}
+select option::checkmark{display:none}
+select option:before{content:'';width:5px;height:5px;background:var(--accent);rotate:45deg;opacity:.45}
+select option:checked:before{opacity:1}
+select option:is(:hover,:focus,:checked){background:var(--tint,#9366ff26);outline:none}
